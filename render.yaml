@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: credit-risk-ml-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
