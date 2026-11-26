@@ -1,7 +1,9 @@
 # Credit Risk ML System
 
 A production-ready credit risk model that predicts whether a borrower will
-default on a loan, with explanations and a live API.
+default on a loan, with explanations and a live demo.
+
+Live demo: https://huggingface.co/spaces/Moeezgorsee56/credit-risk-ml-system
 
 Built as part of my machine learning learning track (Sheryians AI School
 project, built step by step with my own code).
@@ -58,15 +60,14 @@ curl -X POST http://127.0.0.1:8000/predict \
 Example response:
 
 ```json
-{"probability": 0.839, "prediction": 1, "Result": "High Risk"}
+{"default_probability": 0.839, "default_prediction": 1, "threshold": 0.5, "Result": "High Risk"}
 ```
 
 ## Deploy
 
-- **Render (free):** create a Web Service from this repo. `render.yaml`
-  is included, so Render picks up the Docker build automatically.
-- **Hugging Face Spaces (free):** create a Space with the Docker SDK,
-  upload these files, and it runs on port 7860.
+- **Live demo (free):** https://huggingface.co/spaces/Moeezgorsee56/credit-risk-ml-system — Gradio Space running the same trained model. The free ZeroGPU quota is limited per day, so predictions may pause when it runs out.
+- **Render (free tier):** create a Web Service from this repo. `render.yaml` is included, so Render picks up the Docker build automatically. Note: Render asks for a credit card for identity verification even on the free plan.
+- **Hugging Face Docker Spaces:** need a PRO subscription ($9/month).
 
 ## Stack
 
